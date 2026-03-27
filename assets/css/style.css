@@ -69,20 +69,20 @@ p{
 }
 
 .navbar-item{
-    position: relative;
     padding:3px 0;
 }
 
 .navbar-item__link{
+    position: relative;
     color: var(--primary-text-color);
     font-size: 1.6rem;
     font-weight: 400;
     line-height: 1.75; /* 175% */
 }
 
-.navbar-item::after{
+.navbar-item__link::after{
     position: absolute;
-    bottom: 0;
+    bottom: -3px;
     display: none;
     content:"";
     height:1px;
@@ -91,7 +91,8 @@ p{
     border-radius: 99px;
 }
 
-.navbar-item:hover::after{
+.navbar-item:hover .navbar-item__link::after{
+    cursor: pointer;
     display: block;
 }
 

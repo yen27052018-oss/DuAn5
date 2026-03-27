@@ -25,18 +25,28 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/reset.css">
-    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/grid.css">
+    <link rel="stylesheet" href="assets/css/responsize.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 
      <!-- Embed font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <!-- Canonical -->
+     <link rel="canonical" href="https://yen27052018-oss.github.io/DuAn5/">
 </head>
 <body>
+    <!-- PC header -->
     <header class="header">
-        <div class="grid wide">
+        <div class="container">
             <div class="header-inner">
+                <!-- TABLET & MOBILE -->
+                 <label for="menu-checkbox" class="toggle-menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path fill ="currentColor" d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"/></svg>
+                 </label>
+                 <!-- PC -->
                 <img src="./assets/img/Logo.svg" alt="" class="logo">
                 <nav class="navbar">
                     <ul class="navbar-list">
@@ -54,15 +64,52 @@
                         </li>
                     </ul>
                 </nav>
-                <div class="header-action">
+                <div class="header-action hide-on-mobile">
                     <a href="" class="header-action__link">Log in</a>
                     <a href="" class="btn header-action__btn">Sign up</a>
                 </div>
             </div>
         </div>
     </header>
+    <!-- MOBILE & TABLET header -->
+     <header class="mobile-header">
+        <input 
+            type="checkbox" 
+            name="" 
+            id="menu-checkbox" 
+            class="menu-checkbox"
+            hidden>
+        <!-- OVERLAY -->
+        <label for="menu-checkbox" class="menu-overlay"></label>
+        <!-- MENU -->
+        <div class="menu-drawer">
+            <img src="./assets/img/Logo.svg" alt="" class="hide-on-pc">
+            <nav class="navbar-mobile hide-on-pc">
+                <ul class="navbar-list">
+                    <li class="navbar-item">
+                        <a href="" class="navbar-item__link">Home</a>
+                    </li>
+                    <li class="navbar-item">
+                        <a href="" class="navbar-item__link">Products</a>
+                    </li>
+                    <li class="navbar-item">
+                        <a href="" class="navbar-item__link">Features</a>
+                    </li>
+                    <li class="navbar-item">
+                        <a href="" class="navbar-item__link">Blog</a>
+                    </li>
+                    <li class="navbar-item show-on-mobile">
+                        <a href="" class="navbar-item__link">Log in</a>
+                    </li>
+                    <li class="navbar-item show-on-mobile">
+                        <a href="" class="btn navbar-item__link">Sign up</a>
+                    </li>f
+                </ul>
+            </nav>
+        </div>
+     </header>
     <section class="hero">
-        <div class="grid wide">
+        <div class="container">
             <div class="hero-inner">
                 <section class="hero__content">
                     <p class="section__label">Digital Smart Wallet</p>
@@ -107,7 +154,7 @@
     <main>
         <!-- ABOUT -->
         <section class="about">
-            <div class="grid wide">
+            <div class="container">
                 <div class="about-inner">
                     <div class="about__media">
                         <figure class="about-img__wrap">
@@ -157,7 +204,7 @@
         </section>
         <!-- PAYMENT -->
          <section class="payment">
-            <div class="grid wide">
+            <div class="container">
                 <div class="payment-inner">
                     <section class="payment__content">
                         <p class="section__label">Digital Smart Wallet</p>
@@ -211,7 +258,7 @@
          </section>
          <!-- PAYMENT SECOND -->
           <section class="payment">
-            <div class="grid wide">
+            <div class="container">
                 <div class="payment-inner payment-inner__second">
                     <div class="payment__media">
                         <div class="payment__img-wrap">
@@ -280,7 +327,7 @@
          </section>
          <!-- TESTIMONIAL -->
           <section class="testimonial">
-            <div class="grid wide">
+            <div class="container">
                 <div class="testimonial-inner">
                     <p class="section__label testimonial__label">Our Testimonial</p>
                     <h2 class="section__heading testimonial__heading">What Clients Says</h2>
@@ -316,7 +363,7 @@
           </section>
         <!-- BLOG -->
          <section class="blog">
-            <div class="grid wide">
+            <div class="container">
                 <div class="blog-inner">
                     <section class="blog-right">
                         <p class="section__label">Our Blog</p>
@@ -369,7 +416,7 @@
          </section>
         <!-- APP -->
          <section class="app">
-            <div class="grid wide">
+            <div class="container">
                 <div class="app-inner">
                     <div class="app-star app-star__top-left">
                         <svg xmlns="http://www.w3.org/2000/svg" width="154" height="154" viewBox="0 0 154 154" fill="none">
@@ -407,7 +454,7 @@
          </section>
     </main>
     <footer class="footer">
-        <div class="grid wide">
+        <div class="container">
             <div class="footer-inner">
                 <div class="footer-row">
                     <!-- column 1 -->
